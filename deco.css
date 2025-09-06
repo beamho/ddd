@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0 ;
+}
+.nav{
+    margin: 0;
+    display: flex;
+}
+.side-bar{
+    width: 220px;
+    background-color: rgb(195, 45, 45);
+    height: 100%;
+    padding-top: 5px;
+    top: 0;
+    left: 0;
+    position: fixed;
+}
+.logo-side-bar{
+    text-align: center;
+    padding-right: 20px;
+    padding-bottom: 30px;
+}
+.logo-side-bar a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+.side-bar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.bar-item{
+    margin-bottom: 20px;
+}
+.bar-item a {
+    display: flex;
+    align-items: center;
+    color: aliceblue;
+    text-decoration: none;
+    padding: 10px 0;
+    transition: all 0.3 ease;
+}
+.bar-item a:hover {
+    background-color: rgb(200, 200, 200,0.2);
+}
+.bar-item a span {
+    padding-left: 1.5rem;
+    font-size: 16px;
+
+}
+.bar-item a i {
+    font-size: 22px;
+    padding-left: 30px;
+}
+.topbar{
+    position: absolute;
+    width: calc(100% - 220px);
+    left: 220px;
+    transition: .5s;
+}
+.container-topbar{
+    display: flex;
+    width: 100%;
+    height: 40px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    padding-right: 7rem;
+    background-color: rgb(223, 222, 222);
+}
+.toggle{
+    position: relative;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    display: flex;
+}
+ion-icon {
+  color: rgb(0, 0, 0);
+}
+.User{
+    font-size: 18px;
+    background-color: rgb(255, 253, 253);
+    border-radius: 10px;
+
+}
